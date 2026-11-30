@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T04:27:30.170Z",
+ "stand": "2026-11-30T16:02:09.849Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -2645,6 +2645,15 @@
    "ort": null,
    "lat": 46.9154217,
    "lon": 12.3299335,
+   "farbe": "orange"
+  },
+  {
+   "name": "Mittelschule",
+   "strasse": "Schulgasse 6",
+   "plz": null,
+   "ort": null,
+   "lat": 47.9622129,
+   "lon": 16.4052563,
    "farbe": "orange"
   },
   {
