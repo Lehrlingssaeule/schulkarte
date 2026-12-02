@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T07:11:40.597Z",
+ "stand": "2026-12-02T04:53:06.143Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -386,6 +386,15 @@
    "ort": null,
    "lat": 49.32671,
    "lon": 12.10462,
+   "farbe": "orange"
+  },
+  {
+   "name": "BG 13",
+   "strasse": "Fichtnergasse 15",
+   "plz": "1130",
+   "ort": "Wien",
+   "lat": 48.1864463,
+   "lon": 16.2881203,
    "farbe": "orange"
   },
   {
