@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T04:45:04.112Z",
+ "stand": "2026-12-04T05:48:38.476Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -2681,6 +2681,15 @@
    "ort": "Perg",
    "lat": 48.2408785,
    "lon": 14.6381357,
+   "farbe": "orange"
+  },
+  {
+   "name": "Mittelschule 23 Ebelsberg",
+   "strasse": "Ebelsberger Schloßweg 26",
+   "plz": "4033",
+   "ort": "Linz",
+   "lat": 48.2473646,
+   "lon": 14.3343396,
    "farbe": "orange"
   },
   {
