@@ -2,6 +2,7 @@
  "quelle": "https://karte.srv1298492.hstgr.cloud/schulen.json",
  "schulen": [
   {"name":"Aartalschule Aarbergen","lat":50.22684,"lon":8.05574},
+  {"name":"Achtalschule Baienfurt","lat":47.82454,"lon":9.64794},
   {"name":"Adalbert-Stifter-Gemeinschaftsschule Ulm","lat":48.40861,"lon":9.95497},
   {"name":"Adalbert-Stifter-Realschule Schwäbisch Gmünd","lat":48.78759,"lon":9.8275},
   {"name":"Adolf-Reichwein-Gesamtschule Lüdenscheid","lat":51.23416,"lon":7.62674},
@@ -17,6 +18,7 @@
   {"name":"Alleenschule GWRS Kirchheim unter Teck GWRS","lat":48.64576,"lon":9.44831},
   {"name":"Allemannen-Gemeinschaftsschule Hüttlingen","lat":48.89433,"lon":10.10036},
   {"name":"Altenburg-Gemeinschaftsschule Stuttgart","lat":48.81093,"lon":9.20781},
+  {"name":"Altmühltal Realschule Beilngries","lat":49.03177,"lon":11.47716},
   {"name":"Anton-Hansen-Schule Ottweiler","lat":49.40145,"lon":7.15756},
   {"name":"Arnold-Freymuth-Gesamtschule Hamm","lat":51.65951,"lon":7.74494},
   {"name":"August-Weygang-Gemeinschaftsschule Öhringen","lat":49.20037,"lon":9.50922},
@@ -281,7 +283,6 @@
   {"name":"Mittelschule Burgthann","lat":49.35163,"lon":11.31176},
   {"name":"Mittelschule Cadolzburg","lat":49.46383,"lon":10.855},
   {"name":"Mittelschule Feucht","lat":49.37863,"lon":11.20564},
-  {"name":"Mittelschule Freilassing","lat":47.84425,"lon":12.98386},
   {"name":"Mittelschule Fürstenfeldbruck West","lat":48.17007,"lon":11.23254},
   {"name":"Mittelschule Georg-Holzbauer Nürnberg","lat":49.40261,"lon":11.08589},
   {"name":"Mittelschule Hengersberg","lat":48.7762,"lon":13.05337},
