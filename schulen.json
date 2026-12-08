@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T11:57:42.941Z",
+ "stand": "2026-12-08T01:48:55.569Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -8,6 +8,15 @@
    "ort": null,
    "lat": 50.22684,
    "lon": 8.05574,
+   "farbe": "orange"
+  },
+  {
+   "name": "Achtalschule Baienfurt",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 47.82454,
+   "lon": 9.64794,
    "farbe": "orange"
   },
   {
@@ -188,6 +197,15 @@
    "ort": null,
    "lat": 48.81093,
    "lon": 9.20781,
+   "farbe": "orange"
+  },
+  {
+   "name": "Altmühltal Realschule Beilngries",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 49.03177,
+   "lon": 11.47716,
    "farbe": "orange"
   },
   {
@@ -2762,15 +2780,6 @@
    "ort": null,
    "lat": 49.37863,
    "lon": 11.20564,
-   "farbe": "orange"
-  },
-  {
-   "name": "Mittelschule Freilassing",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 47.84425,
-   "lon": 12.98386,
    "farbe": "orange"
   },
   {
