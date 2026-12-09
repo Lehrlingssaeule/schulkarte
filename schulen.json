@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T23:59:55.650Z",
+ "stand": "2026-12-09T11:04:29.279Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -3365,6 +3365,15 @@
    "ort": "Hollabrunn",
    "lat": 48.5598487,
    "lon": 16.0771656,
+   "farbe": "orange"
+  },
+  {
+   "name": "Polytechnische Schule",
+   "strasse": "Burgplatz 3",
+   "plz": "2136",
+   "ort": "Laa an der Thaya",
+   "lat": 48.7237362,
+   "lon": 16.3867579,
    "farbe": "orange"
   },
   {
