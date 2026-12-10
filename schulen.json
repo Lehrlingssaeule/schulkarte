@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T11:04:29.279Z",
+ "stand": "2026-12-10T01:40:58.962Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -1889,6 +1889,15 @@
    "ort": null,
    "lat": 50.32593,
    "lon": 11.89133,
+   "farbe": "orange"
+  },
+  {
+   "name": "Höhere Bundeslehranstalt für wirtschaftliche Berufe",
+   "strasse": "Straßergasse 37-39",
+   "plz": "1190",
+   "ort": "Wien-Döbling",
+   "lat": 48.2553027,
+   "lon": 16.3378519,
    "farbe": "orange"
   },
   {
