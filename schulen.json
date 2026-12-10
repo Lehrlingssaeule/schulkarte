@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T01:40:58.962Z",
+ "stand": "2026-12-10T16:38:11.354Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -917,6 +917,15 @@
    "ort": null,
    "lat": 51.35598,
    "lon": 7.46944,
+   "farbe": "orange"
+  },
+  {
+   "name": "FMS Wien 10",
+   "strasse": "Pernerstorfergasse 30-32",
+   "plz": "1100",
+   "ort": "Wien",
+   "lat": 48.1768359,
+   "lon": 16.3752604,
    "farbe": "orange"
   },
   {
@@ -1901,12 +1910,39 @@
    "farbe": "orange"
   },
   {
+   "name": "Höhere Bundeslehranstalt für wirtschaftliche Berufe",
+   "strasse": "Donaulände 72",
+   "plz": "3430",
+   "ort": "Tulln",
+   "lat": 48.3324338,
+   "lon": 16.0649524,
+   "farbe": "orange"
+  },
+  {
+   "name": "Höhere Bundeslehranstalt für wirtschaftliche Berufe",
+   "strasse": "Pfarrgasse 6",
+   "plz": "8330",
+   "ort": "Feldbach",
+   "lat": 46.9553879,
+   "lon": 15.8857188,
+   "farbe": "orange"
+  },
+  {
    "name": "Höhere Bundeslehranstalt für wirtschaftliche Berufe (die Schrödinger)",
    "strasse": "Schrödingerstraße 5",
    "plz": "8020",
    "ort": "Graz",
    "lat": 47.0791359,
    "lon": 15.4208852,
+   "farbe": "orange"
+  },
+  {
+   "name": "Höhere Lehranstalt für wirtschaftliche Berufe der Stadt Wiener Neustadt",
+   "strasse": "Burgplatz 1",
+   "plz": "2700",
+   "ort": "Wiener Neustadt",
+   "lat": 47.8081031,
+   "lon": 16.2466985,
    "farbe": "orange"
   },
   {

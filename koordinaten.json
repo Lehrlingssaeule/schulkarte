@@ -241,5 +241,21 @@
  "Straßergasse 37-39, Wien-Döbling, Wien 1190": {
   "lat": 48.2553027,
   "lon": 16.3378519
+ },
+ "Pernerstorfergasse 30-32, Wien, Wien 1100": {
+  "lat": 48.1768359,
+  "lon": 16.3752604
+ },
+ "Burgplatz 1, Wiener Neustadt, Niederösterreich 2700": {
+  "lat": 47.8081031,
+  "lon": 16.2466985
+ },
+ "Donaulände 72, Tulln, Niederösterreich 3430": {
+  "lat": 48.3324338,
+  "lon": 16.0649524
+ },
+ "Pfarrgasse 6, Feldbach, Steiermark 8330": {
+  "lat": 46.9553879,
+  "lon": 15.8857188
  }
 }
