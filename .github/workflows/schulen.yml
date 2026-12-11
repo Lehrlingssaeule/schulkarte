@@ -54,6 +54,10 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Schulen von azubisaeule.de holen
+        continue-on-error: true
+        run: node azubisaeule.js
+
       - name: Schulen aus Pipedrive holen
         env:
           PIPEDRIVE_TOKEN: ${{ secrets.PIPEDRIVE_TOKEN }}
@@ -64,7 +68,7 @@ jobs:
         run: |
           git config user.name "Schulkarte"
           git config user.email "actions@github.com"
-          git add schulen.json koordinaten.json
+          git add schulen.json koordinaten.json azubisaeule.json
           if git diff --staged --quiet; then
             echo "Keine Aenderung."
           else
