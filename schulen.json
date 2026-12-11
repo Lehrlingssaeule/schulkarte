@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T20:17:36.767Z",
+ "stand": "2026-12-11T20:25:24.987Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -2000,15 +2000,6 @@
    "farbe": "orange"
   },
   {
-   "name": "Höhere technische Bundeslehr- und Versuchsanstalt",
-   "strasse": "Negrellistraße 50",
-   "plz": "6830",
-   "ort": "Rankweil",
-   "lat": 47.2718742,
-   "lon": 9.6311846,
-   "farbe": "orange"
-  },
-  {
    "name": "Hölderlin Werkrealschule Lauffen a.N.",
    "strasse": null,
    "plz": null,
@@ -3252,15 +3243,6 @@
   },
   {
    "name": "Neue Mittelschule",
-   "strasse": "Franz Reiter-Straße 19",
-   "plz": "6973",
-   "ort": "Höchst",
-   "lat": 47.46238,
-   "lon": 9.6353033,
-   "farbe": "orange"
-  },
-  {
-   "name": "Neue Mittelschule",
    "strasse": "Gnas 126",
    "plz": "8342",
    "ort": "Gnas",
@@ -3563,15 +3545,6 @@
    "ort": "Waidhofen an der Thaya",
    "lat": 48.812873,
    "lon": 15.283611,
-   "farbe": "orange"
-  },
-  {
-   "name": "Polytechnische Schule",
-   "strasse": "Lustenauerstraße 17a",
-   "plz": "6850",
-   "ort": "Dornbirn",
-   "lat": 47.4061888,
-   "lon": 9.7372738,
    "farbe": "orange"
   },
   {
