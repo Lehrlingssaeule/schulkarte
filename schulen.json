@@ -1,6 +1,15 @@
 {
- "stand": "2026-12-11T08:23:41.881Z",
+ "stand": "2026-12-11T20:17:36.767Z",
  "schulen": [
+  {
+   "name": "205. Schule Oberschule Leipzig",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 51.3458,
+   "lon": 12.35365,
+   "farbe": "orange"
+  },
   {
    "name": "Aartalschule Aarbergen",
    "strasse": null,
@@ -389,6 +398,15 @@
    "farbe": "orange"
   },
   {
+   "name": "Berufskolleg Werther Brücke Wuppertal",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 51.2735,
+   "lon": 7.2043,
+   "farbe": "orange"
+  },
+  {
    "name": "Bettine-von-Arnim-Gesamtschule Langenfeld",
    "strasse": null,
    "plz": null,
@@ -722,6 +740,15 @@
    "farbe": "orange"
   },
   {
+   "name": "Ehrenbürg-Gymnasium Forchheim",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 49.71501,
+   "lon": 11.05834,
+   "farbe": "orange"
+  },
+  {
    "name": "Eichbottschule Leingarten",
    "strasse": null,
    "plz": null,
@@ -1052,6 +1079,15 @@
    "ort": null,
    "lat": 51.9839,
    "lon": 8.80342,
+   "farbe": "orange"
+  },
+  {
+   "name": "Friedensschule Gesamtschule Hamm",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 51.68111,
+   "lon": 7.8285,
    "farbe": "orange"
   },
   {
@@ -1577,6 +1613,15 @@
    "farbe": "orange"
   },
   {
+   "name": "Grund- und Mittelschule Ebersdorf",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 50.21752,
+   "lon": 11.07437,
+   "farbe": "orange"
+  },
+  {
    "name": "Grund- und Mittelschule Kirchenlamitz",
    "strasse": null,
    "plz": null,
@@ -1664,6 +1709,15 @@
    "ort": null,
    "lat": 49.94654,
    "lon": 11.58478,
+   "farbe": "orange"
+  },
+  {
+   "name": "Gymnasium Helene-Lange-Schule Hannover",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 52.36646,
+   "lon": 9.71698,
    "farbe": "orange"
   },
   {
@@ -2387,6 +2441,15 @@
    "farbe": "orange"
   },
   {
+   "name": "Leibniz-Gymnasium Rottweil",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 48.16188,
+   "lon": 8.62146,
+   "farbe": "orange"
+  },
+  {
    "name": "Lenneschule Altena/Nachrodt-Wiblingwerde - Standort Altena",
    "strasse": null,
    "plz": null,
@@ -2504,6 +2567,24 @@
    "farbe": "orange"
   },
   {
+   "name": "Maria-Gress-Schule Iffezheim",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 48.82195,
+   "lon": 8.15169,
+   "farbe": "orange"
+  },
+  {
+   "name": "Maria-Ward-Gymnasium Bamberg",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 49.88628,
+   "lon": 10.90138,
+   "farbe": "orange"
+  },
+  {
    "name": "Maria-Ward-Gymnasium Nürnberg",
    "strasse": null,
    "plz": null,
@@ -2591,6 +2672,15 @@
    "ort": null,
    "lat": 50.86642,
    "lon": 9.72979,
+   "farbe": "orange"
+  },
+  {
+   "name": "Messelbergschule Donzdorf",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 48.68576,
+   "lon": 9.81342,
    "farbe": "orange"
   },
   {
@@ -3170,6 +3260,15 @@
    "farbe": "orange"
   },
   {
+   "name": "Neue Mittelschule",
+   "strasse": "Gnas 126",
+   "plz": "8342",
+   "ort": "Gnas",
+   "lat": 46.8810421,
+   "lon": 15.8242841,
+   "farbe": "orange"
+  },
+  {
    "name": "Neue Mittelschule 1",
    "strasse": "Hubert-Danzl-Platz 1",
    "plz": "6130",
@@ -3446,6 +3545,15 @@
    "ort": "Pottenstein",
    "lat": 47.961075,
    "lon": 16.0943038,
+   "farbe": "orange"
+  },
+  {
+   "name": "Polytechnische Schule",
+   "strasse": "Gürtel 13",
+   "plz": "3270",
+   "ort": "Scheibbs",
+   "lat": 48.0064442,
+   "lon": 15.1685442,
    "farbe": "orange"
   },
   {
@@ -4151,6 +4259,15 @@
    "farbe": "orange"
   },
   {
+   "name": "St. Laurentius-Schule Wuppertal",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 51.2529,
+   "lon": 7.13507,
+   "farbe": "orange"
+  },
+  {
    "name": "St. Martin Mittelschule Mallersdorf-Pfaffenberg",
    "strasse": null,
    "plz": null,
@@ -4265,6 +4382,15 @@
    "ort": null,
    "lat": 49.84807,
    "lon": 9.60959,
+   "farbe": "orange"
+  },
+  {
+   "name": "Staatliche Realschule Neufahrn",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 48.74036,
+   "lon": 12.19627,
    "farbe": "orange"
   },
   {
