@@ -212,6 +212,7 @@ async function main() {
         ? deal.org_id.value
         : deal.org_id;
     if (!orgId) continue;
+    if (deal.status === "lost") continue; // verlorene Deals nicht auf die Karte
 
     const stage = stages[deal.stage_id];
     if (!stage || stage.pipeline !== PIPELINE) continue;
