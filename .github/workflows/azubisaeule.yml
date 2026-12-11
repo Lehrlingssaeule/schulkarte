@@ -1,16 +1,8 @@
 name: Azubisäule-Schulen aktualisieren
 
 on:
-  # Laeuft um 11:00, 14:00 und 18:00 Wiener Zeit.
-  # GitHub rechnet in UTC, daher je zwei Termine (Sommer-/Winterzeit);
-  # der Job "zeit" laesst nur den passenden durch.
-  schedule:
-    - cron: "0 9 * * *"
-    - cron: "0 10 * * *"
-    - cron: "0 12 * * *"
-    - cron: "0 13 * * *"
-    - cron: "0 16 * * *"
-    - cron: "0 17 * * *"
+  # Nur noch von Hand. Der automatische Abgleich laeuft jetzt im
+  # Workflow "Schulen aktualisieren" (11, 14, 18 Uhr Wien) mit.
   workflow_dispatch:
 
 permissions:
