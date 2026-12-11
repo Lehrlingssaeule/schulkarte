@@ -3,10 +3,10 @@
    azubisaeule.json.
 
    Quelle: die öffentliche Karte auf azubisaeule.de/unternehmen/standorte/
-   (eingebettet von https://karte.srv1298492.hstgr.cloud/). Dort liegen die
+   (eingebettet von https://karte.azubisaeule.de/). Dort liegen die
    Schulen fertig mit Koordinaten in schulen.json. Kein Token nötig.
 
-   Wird von GitHub einmal pro Woche ausgeführt (.github/workflows/azubisaeule.yml).
+   Wird von GitHub täglich um 11, 14 und 18 Uhr (Wien) ausgeführt (.github/workflows/azubisaeule.yml).
 
    Aufruf:  node azubisaeule.js            -> nur Name + Koordinaten (öffentlich)
             node azubisaeule.js --adresse  -> zusätzlich Straße, PLZ, Ort (intern)
@@ -14,7 +14,7 @@
 
 import { writeFile, readFile } from "node:fs/promises";
 
-const QUELLE = "https://karte.srv1298492.hstgr.cloud/schulen.json";
+const QUELLE = "https://karte.azubisaeule.de/schulen.json";
 const DATEI = "azubisaeule.json";
 const MIT_ADRESSE = process.argv.includes("--adresse");
 
