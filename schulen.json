@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-13T06:42:08.799Z",
+ "stand": "2026-12-14T01:29:49.244Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -953,6 +953,15 @@
    "ort": "Wien",
    "lat": 48.1768359,
    "lon": 16.3752604,
+   "farbe": "orange"
+  },
+  {
+   "name": "FMS/PTS im Zentrum",
+   "strasse": "Burggasse 14-16",
+   "plz": "1070",
+   "ort": "Wien",
+   "lat": 48.2044082,
+   "lon": 16.3544674,
    "farbe": "orange"
   },
   {
