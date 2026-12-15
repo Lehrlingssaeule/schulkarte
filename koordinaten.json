@@ -281,5 +281,9 @@
  "Erlgasse 32-34, Wien, Wien 1120": {
   "lat": 48.17661,
   "lon": 16.3272666
+ },
+ "Wildbergstraße 18, 4040 Linz": {
+  "lat": 48.31509,
+  "lon": 14.2856553
  }
 }

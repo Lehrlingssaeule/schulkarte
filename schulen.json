@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T10:35:31.109Z",
+ "stand": "2026-12-15T13:07:44.307Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -3653,6 +3653,15 @@
    "ort": null,
    "lat": 51.4992,
    "lon": 7.5232,
+   "farbe": "orange"
+  },
+  {
+   "name": "Privatschule \"Anton Bruckner International School\" des Vereins \"ABIS - Association of Anton Bruckner",
+   "strasse": "Wildbergstraße 18",
+   "plz": null,
+   "ort": null,
+   "lat": 48.31509,
+   "lon": 14.2856553,
    "farbe": "orange"
   },
   {
