@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T06:54:35.059Z",
+ "stand": "2026-12-15T07:13:16.771Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -1016,15 +1016,6 @@
    "ort": null,
    "lat": 51.18327,
    "lon": 6.86249,
-   "farbe": "orange"
-  },
-  {
-   "name": "Freie Evangelische Oberschule Görlitz",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 51.15471,
-   "lon": 14.99289,
    "farbe": "orange"
   },
   {
@@ -2766,6 +2757,15 @@
   },
   {
    "name": "Mittelschule",
+   "strasse": "Medwedweg 18",
+   "plz": "1110",
+   "ort": "Wien",
+   "lat": 48.1835675,
+   "lon": 16.4161206,
+   "farbe": "orange"
+  },
+  {
+   "name": "Mittelschule",
    "strasse": "Lindenweg 6",
    "plz": "6094",
    "ort": "Axams",
@@ -2843,6 +2843,15 @@
    "ort": "Perg",
    "lat": 48.2408785,
    "lon": 14.6381357,
+   "farbe": "orange"
+  },
+  {
+   "name": "Mittelschule 2 Tabor",
+   "strasse": "Taschelried 1",
+   "plz": "4400",
+   "ort": "Steyr",
+   "lat": 48.0512554,
+   "lon": 14.416046,
    "farbe": "orange"
   },
   {
@@ -3770,6 +3779,15 @@
    "ort": null,
    "lat": 48.18561,
    "lon": 8.97102,
+   "farbe": "orange"
+  },
+  {
+   "name": "Realschule Neckartenzlingen",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 48.58557,
+   "lon": 9.24375,
    "farbe": "orange"
   },
   {

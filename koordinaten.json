@@ -269,5 +269,13 @@
  "Burggasse 14-16, Wien, Wien 1070": {
   "lat": 48.2044082,
   "lon": 16.3544674
+ },
+ "Medwedweg 18, Wien, Wien 1110": {
+  "lat": 48.1835675,
+  "lon": 16.4161206
+ },
+ "Taschelried 1, Steyr, Oberösterreich 4400": {
+  "lat": 48.0512554,
+  "lon": 14.416046
  }
 }
