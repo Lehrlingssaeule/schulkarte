@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T07:13:16.771Z",
+ "stand": "2026-12-15T10:35:31.109Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -431,6 +431,15 @@
    "ort": "Wien",
    "lat": 48.1864463,
    "lon": 16.2881203,
+   "farbe": "orange"
+  },
+  {
+   "name": "BG, BRG",
+   "strasse": "Erlgasse 32-34",
+   "plz": "1120",
+   "ort": "Wien",
+   "lat": 48.17661,
+   "lon": 16.3272666,
    "farbe": "orange"
   },
   {
