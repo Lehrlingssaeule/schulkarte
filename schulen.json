@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T13:07:44.307Z",
+ "stand": "2026-12-16T04:37:18.062Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -497,6 +497,15 @@
    "farbe": "orange"
   },
   {
+   "name": "Bundeshandelsakademie I",
+   "strasse": "Stelzhamerstraße 20",
+   "plz": "4600",
+   "ort": "Wels",
+   "lat": 48.1609685,
+   "lon": 14.0287428,
+   "farbe": "orange"
+  },
+  {
    "name": "Camerloher Gymnasium Freising",
    "strasse": null,
    "plz": null,
@@ -791,6 +800,15 @@
    "ort": null,
    "lat": 47.76176,
    "lon": 8.83664,
+   "farbe": "orange"
+  },
+  {
+   "name": "Elisabethenschule Hofheim i.Taunus",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 50.08848,
+   "lon": 8.44281,
    "farbe": "orange"
   },
   {
