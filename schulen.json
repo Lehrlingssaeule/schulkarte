@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T23:18:00.989Z",
+ "stand": "2026-12-17T16:11:11.208Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -1043,6 +1043,15 @@
    "ort": null,
    "lat": 51.18327,
    "lon": 6.86249,
+   "farbe": "orange"
+  },
+  {
+   "name": "Freie Evangelische Oberschule Görlitz",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 51.15471,
+   "lon": 14.99289,
    "farbe": "orange"
   },
   {
