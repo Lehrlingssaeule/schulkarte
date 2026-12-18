@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T16:00:41.346Z",
+ "stand": "2026-12-18T17:59:13.002Z",
  "schulen": [
   {
    "name": "205. Schule Oberschule Leipzig",
@@ -1331,6 +1331,15 @@
    "ort": null,
    "lat": 49.28603,
    "lon": 7.16632,
+   "farbe": "orange"
+  },
+  {
+   "name": "Gemeinschaftsschule Unterm Hohenrechberg Waldstetten",
+   "strasse": null,
+   "plz": null,
+   "ort": null,
+   "lat": 48.76919,
+   "lon": 9.818,
    "farbe": "orange"
   },
   {
