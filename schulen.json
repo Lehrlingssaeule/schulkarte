@@ -1,15 +1,6 @@
 {
- "stand": "2026-12-19T20:00:23.550Z",
+ "stand": "2026-12-20T15:29:16.279Z",
  "schulen": [
-  {
-   "name": "205. Schule Oberschule Leipzig",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 51.3458,
-   "lon": 12.35365,
-   "farbe": "orange"
-  },
   {
    "name": "Aartalschule Aarbergen",
    "strasse": null,
@@ -758,15 +749,6 @@
    "farbe": "orange"
   },
   {
-   "name": "Ehrenbürg-Gymnasium Forchheim",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 49.71501,
-   "lon": 11.05834,
-   "farbe": "orange"
-  },
-  {
    "name": "Eichbottschule Leingarten",
    "strasse": null,
    "plz": null,
@@ -800,15 +782,6 @@
    "ort": null,
    "lat": 47.76176,
    "lon": 8.83664,
-   "farbe": "orange"
-  },
-  {
-   "name": "Elisabethenschule Hofheim i.Taunus",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 50.08848,
-   "lon": 8.44281,
    "farbe": "orange"
   },
   {
@@ -1331,15 +1304,6 @@
    "ort": null,
    "lat": 49.28603,
    "lon": 7.16632,
-   "farbe": "orange"
-  },
-  {
-   "name": "Gemeinschaftsschule Unterm Hohenrechberg Waldstetten",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 48.76919,
-   "lon": 9.818,
    "farbe": "orange"
   },
   {
@@ -2477,15 +2441,6 @@
    "farbe": "orange"
   },
   {
-   "name": "Leibniz-Gymnasium Rottweil",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 48.16188,
-   "lon": 8.62146,
-   "farbe": "orange"
-  },
-  {
    "name": "Lenneschule Altena/Nachrodt-Wiblingwerde - Standort Altena",
    "strasse": null,
    "plz": null,
@@ -2603,24 +2558,6 @@
    "farbe": "orange"
   },
   {
-   "name": "Maria-Gress-Schule Iffezheim",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 48.82195,
-   "lon": 8.15169,
-   "farbe": "orange"
-  },
-  {
-   "name": "Maria-Ward-Gymnasium Bamberg",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 49.88628,
-   "lon": 10.90138,
-   "farbe": "orange"
-  },
-  {
    "name": "Maria-Ward-Gymnasium Nürnberg",
    "strasse": null,
    "plz": null,
@@ -2708,15 +2645,6 @@
    "ort": null,
    "lat": 50.86642,
    "lon": 9.72979,
-   "farbe": "orange"
-  },
-  {
-   "name": "Messelbergschule Donzdorf",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 48.68576,
-   "lon": 9.81342,
    "farbe": "orange"
   },
   {
@@ -3836,15 +3764,6 @@
    "farbe": "orange"
   },
   {
-   "name": "Realschule Neckartenzlingen",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 48.58557,
-   "lon": 9.24375,
-   "farbe": "orange"
-  },
-  {
    "name": "Realschule Neuffen",
    "strasse": null,
    "plz": null,
@@ -4317,8 +4236,8 @@
    "strasse": null,
    "plz": null,
    "ort": null,
-   "lat": 51.2529,
-   "lon": 7.13507,
+   "lat": 51.25518,
+   "lon": 7.14791,
    "farbe": "orange"
   },
   {
@@ -4436,15 +4355,6 @@
    "ort": null,
    "lat": 49.84807,
    "lon": 9.60959,
-   "farbe": "orange"
-  },
-  {
-   "name": "Staatliche Realschule Neufahrn",
-   "strasse": null,
-   "plz": null,
-   "ort": null,
-   "lat": 48.74036,
-   "lon": 12.19627,
    "farbe": "orange"
   },
   {
