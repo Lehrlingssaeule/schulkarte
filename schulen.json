@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T20:24:19.112Z",
+ "stand": "2026-12-21T19:37:40.953Z",
  "schulen": [
   {
    "name": "Aartalschule Aarbergen",
@@ -2735,6 +2735,15 @@
    "ort": "Wien",
    "lat": 48.1835675,
    "lon": 16.4161206,
+   "farbe": "orange"
+  },
+  {
+   "name": "Mittelschule",
+   "strasse": "Schulgasse 10",
+   "plz": "2821",
+   "ort": "Lanzenkirchen",
+   "lat": 47.7445212,
+   "lon": 16.2387788,
    "farbe": "orange"
   },
   {
